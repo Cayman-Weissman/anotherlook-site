@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AnotherLook. — Paid product feedback</title>
+<meta name="description" content="Run a private feedback campaign or earn money reviewing products on iPhone. See how AnotherLook works and calculate campaign costs.">
+<link rel="icon" href="SignInArt.png">
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:36px}body{margin:0;color:#101012;font:16px/1.5 -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:-.025em}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}header,nav,footer,.actions,.row{display:flex;align-items:center;justify-content:space-between;gap:28px}header,section,footer{width:min(1180px,89%);margin:auto}header{height:94px}.logo{font-weight:750;font-size:26px;letter-spacing:-.07em}nav,footer{font-size:14px;font-weight:500}.pill{display:inline-flex;align-items:center;justify-content:center;border-radius:60px;background:#101012;color:white;padding:15px 25px;font-weight:550;font-size:15px;gap:16px}.pill:hover{background:#363639;text-decoration:none}header .pill{padding:10px 19px;font-size:14px}.hero,.grid{display:grid;grid-template-columns:1fr 1fr;align-items:center}.hero{min-height:min(720px,78vh);padding:65px 0 95px}.tag{display:inline-flex;align-items:center;gap:9px;font-size:13px;font-weight:550;background:#f4f4f6;padding:7px 14px;border-radius:30px}.tag:before{content:'';width:7px;height:7px;border-radius:100%;background:#777}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1;letter-spacing:-.075em;font-weight:650}h1{font-size:clamp(64px,7.5vw,108px);margin:26px 0;line-height:.96}p{color:#606065;font-size:18px;max-width:440px;margin:18px 0}.hero p{font-size:clamp(18px,1.5vw,21px)}.actions{justify-content:flex-start;margin-top:32px;font-weight:550;font-size:15px}.art{position:relative}.art img{width:100%;display:block;filter:drop-shadow(0 28px 20px #0001)}.art:after{content:'';position:absolute;width:65%;height:5%;left:18%;bottom:-10%;background:#0002;border-radius:100%;filter:blur(15px)}.grid{gap:22px;align-items:stretch}article,.calc{background:#f6f6f8;border-radius:36px;padding:clamp(28px,4vw,60px)}article img{width:180px;height:135px;object-fit:contain;display:block;margin:0 auto 34px}h2{font-size:clamp(38px,4.2vw,66px)}h3{font-size:34px;letter-spacing:-.05em}article a{font-weight:600}.pricing,.faq{padding:100px 0;align-items:center}.calc{background:#151517;color:white;font-variant-numeric:tabular-nums}.row{padding:11px 0;gap:12px}input{width:110px;border:1px solid #555;background:#29292c;color:white;border-radius:14px;padding:12px;font:inherit;text-align:right}.total{border-top:1px solid #444;margin-top:14px;padding-top:22px;font-size:22px;font-weight:600}.faq{border-top:1px solid #ddd;align-items:start}details{border-bottom:1px solid #ddd;padding:20px 0}summary{cursor:pointer;font-weight:550;font-size:19px}details p{font-size:16px}details a{text-decoration:underline}footer{border-top:1px solid #ddd;padding:38px 0;flex-wrap:wrap}footer span{color:#666}
+@media(max-width:760px){nav{display:none}header{height:74px}.hero,.grid{grid-template-columns:1fr}.hero{padding:34px 0 78px;gap:48px}.art{width:85%;margin:auto}h1{font-size:15vw}.actions{gap:18px;font-size:14px}.pill{padding:14px 19px;font-size:14px}.pricing,.faq{padding:58px 0}.logo{font-size:23px}footer{gap:14px}.calc{padding:24px}.total{font-size:19px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><a class="logo" href="./">AnotherLook.</a><nav><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav><a class="pill" href="mailto:cayweissman@icloud.com">Contact us ↗</a></header>
+<main>
+<section class="hero"><div><span class="tag">Coming soon to iPhone</span>
+<h1>Get honest<br>feedback.</h1>
+<p>See your product through someone else’s eyes. Pay people to try it and tell you where they got stuck.</p>
+<div class="actions"><a class="pill" href="#how">How it works <span>↓</span></a><a href="#pricing">See pricing ↗</a></div></div>
+<div class="art"><img src="SignInArt.png" alt="" fetchpriority="high"></div></section>
+<section class="grid" id="how">
+<article><img src="LaunchArt.png" alt="" loading="lazy"><h3>Run a campaign.</h3><p>Share a link, describe what to try, and ask a few questions. Choose how many responses you want and what each one pays.</p><a href="#pricing">Calculate your cost ↗</a></article>
+<article><img src="CampaignArt.png" alt="" loading="lazy"><h3>Get paid to review.</h3><p>Pick a campaign, follow the steps, and share what worked and what didn’t. You keep the full reward for each eligible response.</p><a href="#faq">Explore payouts ↓</a></article>
+</section>
+<section class="grid pricing" id="pricing"><div><h2>One fee.<br>Upfront.</h2><p>Campaign owners pay a 20% fee on top of rewards. The minimum reward budget is $20. Reviewers pay no withdrawal fee.</p></div>
+<div class="calc"><label class="row">Responses<input id="count" type="number" min="1" max="999999" value="100"></label><label class="row">Reward each ($)<input id="reward" type="number" min=".01" max="999999" step=".01" value="0.50"></label>
+<div aria-live="polite"><div class="row">Reviewer rewards<b id="pool">$50.00</b></div><div class="row">Service fee (20%)<b id="fee">$10.00</b></div><div class="row total">Total <span id="total">$60.00</span></div></div></div></section>
+<section class="grid faq" id="faq"><div><h2>Questions?</h2><p>Contact Substant LLC at<br><a href="mailto:cayweissman@icloud.com">cayweissman@icloud.com ↗</a></p></div>
+<div>
+<details open><summary>When can I withdraw?</summary><p>Once your available earnings reach $20, you can request a payout to an eligible debit card. Identity verification is required before your first withdrawal.</p></details>
+<details><summary>Are reviews public?</summary><p>Feedback goes directly to the campaign owner. AnotherLook is for private product research. It doesn’t pay people to post ratings or public reviews.</p></details>
+<details><summary>Does starting a review guarantee payment?</summary><p>No. Starting doesn’t reserve a spot. Eligible submissions earn the listed reward in the order they arrive until the campaign fills.</p></details>
+<details><summary>Who can join?</summary><p>We’re preparing to launch for people 18 and older in the United States on iPhone. This website doesn’t accept payments or signups.</p></details>
+<details id="privacy"><summary>How does this website handle data?</summary><p>This calculator runs in your browser. We don’t use analytics or advertising cookies. GitHub Pages hosts the site and logs IP addresses for security. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>. If you email us, we use your address and message to respond. Please leave out card numbers and identity documents.</p></details>
+</div></section></main>
+<footer><a class="logo" href="./">AnotherLook.</a><span>© 2026 Substant LLC</span><a href="#privacy" onclick="document.querySelector('#privacy').open=true">Website privacy</a><a href="mailto:cayweissman@icloud.com">Support ↗</a></footer>
+<script>
+const el=id=>document.getElementById(id),usd=new Intl.NumberFormat('en-US',{style:'currency',currency:'USD'});
+function update(){
+const count=el('count'),reward=el('reward'),budget=count.valueAsNumber*Math.round(100*reward.valueAsNumber),fee=Math.round(budget/5);
+const ok=count.validity.valid&&reward.validity.valid&&Number.isFinite(budget);
+el('pool').textContent=ok?usd.format(budget/100):'—';
+el('fee').textContent=ok?usd.format(fee/100):'—';
+el('total').textContent=!ok?'Check amounts':budget<2000?'$20 reward minimum':budget+fee>99999999?'Over limit':usd.format((budget+fee)/100);
+}
+document.addEventListener('input',update);update();
+if(location.hash==='#privacy')el('privacy').open=true;
+</script></body></html>
